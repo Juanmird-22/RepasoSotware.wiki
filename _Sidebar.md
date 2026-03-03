@@ -1,3 +1,3 @@
 ---
-##Listado HU
+#Listado HU
 [Lista de Usuario](ListaDeUsuario)
