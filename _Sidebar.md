@@ -1,3 +1,3 @@
 ---
 Listado HU
-(Listado de Historias)(Listado)
+[Lista de Usuario](Lista de Usuario)
